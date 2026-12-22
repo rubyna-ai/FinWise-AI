@@ -75,8 +75,8 @@ function Sidebar({
             <p>Your finances are saved only in this browser session.</p>
           </div>
           <div className="profile-row">
-            <div className="avatar">AS</div>
-            <div className="profile-copy"><strong>Anish Shrestha</strong><span>Personal account</span></div>
+            <div className="avatar">R</div>
+            <div className="profile-copy"><strong>Rubina</strong><span>Personal account</span></div>
             <button className="icon-button profile-more" aria-label="Account options"><span>···</span></button>
           </div>
         </div>
@@ -106,7 +106,7 @@ function PageHeader({
         <span className="account-demo-tag">SAMPLE PROFILE</span>
         <span className="today-label"><Icon name="clock" size={15} /> Tuesday, Dec 8</span>
         {active !== "chat" && <button className="button button-secondary export-button" onClick={onExport}><Icon name="download" size={16} /> Export</button>}
-        <div className="top-avatar" title="Anish Shrestha">AS</div>
+        <div className="top-avatar" title="Rubina">R</div>
       </div>
     </header>
   );
@@ -218,7 +218,7 @@ function Dashboard({
   return (
     <>
       <section className="welcome-banner">
-        <div className="welcome-copy"><span className="welcome-kicker">TUESDAY, DECEMBER 8, 2026</span><h2>Good morning, Anish <span>✳</span></h2><p>Small steps today make a more confident tomorrow.</p></div>
+        <div className="welcome-copy"><span className="welcome-kicker">TUESDAY, DECEMBER 8, 2026</span><h2>Good morning, Rubina <span>✳</span></h2><p>Small steps today make a more confident tomorrow.</p></div>
         <div className="welcome-decoration"><div className="welcome-orbit orbit-one" /><div className="welcome-orbit orbit-two" /><div className="welcome-sun">रू</div><div className="welcome-leaf leaf-one" /><div className="welcome-leaf leaf-two" /></div>
       </section>
 
@@ -478,7 +478,7 @@ function RiskPage({ records, onNavigate }: { records: FinanceRecord[]; onNavigat
 
 type ChatMessage = { id: number; role: "assistant" | "user"; text: string };
 const starterMessages: ChatMessage[] = [
-  { id: 1, role: "assistant", text: "Namaste, Anish! I’m here to help you feel more confident about your finances. Ask me about budgeting, saving, or financial concepts — I’ll keep it simple." },
+  { id: 1, role: "assistant", text: "Namaste, Rubina! I’m here to help you feel more confident about your finances. Ask me about budgeting, saving, or financial concepts — I’ll keep it simple." },
 ];
 const suggestedQuestions = ["How can I start an emergency fund?", "Help me understand my savings rate", "What does diversification mean?"];
 

@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f7f9;
-  --foreground: #19263b;
-  --muted: #7c8798;
-  --line: #e9edf2;
-  --navy: #182942;
-  --blue: #5275d0;
+  color-scheme: dark;
+  --background: #101a22;
+  --foreground: #e7efeb;
+  --muted: #a4b4b2;
+  --line: #33474b;
+  --navy: #16252e;
+  --blue: #87c8a8;
   --font-sans: Arial, Helvetica, sans-serif;
 }
 
@@ -568,4 +569,385 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   .mini-line { width: 34px; }
   .risk-summary-icon { height: 32px; width: 32px; }
   .risk-total { display: none; }
+}
+
+/* Dark theme: keep the same layout and make each surface easy to read. */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.sidebar,
+.metric-card,
+.panel,
+.chat-shell {
+  background: #16252e;
+  border-color: #33474b;
+}
+
+.topbar {
+  background: rgba(16, 26, 34, .96);
+  border-color: #33474b;
+}
+
+.sidebar-note,
+.insight-card,
+.chat-history {
+  background: #1b2b33;
+  border-color: #33474b;
+}
+
+.welcome-banner,
+.risk-summary-banner {
+  background: #1c3035;
+  border-color: #33474b;
+}
+
+.brand-copy strong,
+.topbar-heading h1,
+.welcome-copy h2,
+.metric-value,
+.section-title-row h2,
+.savings-ring strong,
+.savings-copy > strong,
+.savings-foot strong,
+.donut-chart strong,
+.allocation-row strong,
+.health-score,
+.health-checks strong,
+.insight-card h3,
+.transaction-copy strong,
+.market-stat > strong,
+.company-detail-head h2,
+.company-price strong,
+.company-kpis strong,
+.comparison-row > strong,
+.risk-summary-banner h2,
+.risk-total strong,
+.risk-asset-title strong,
+.risk-indicator strong,
+.chat-history-heading strong,
+.chat-header > div:nth-child(2) strong,
+.profile-copy strong {
+  color: #e7efeb;
+}
+
+.workspace-label,
+.eyebrow,
+.brand-copy small,
+.nav-item,
+.sidebar-note p,
+.profile-copy span,
+.today-label,
+.welcome-copy p,
+.metric-top,
+.metric-detail,
+.metric-period,
+.section-title-row p,
+.savings-copy > span,
+.savings-copy p,
+.savings-ring span,
+.savings-foot,
+.allocation-row,
+.panel-footnote,
+.health-checks small,
+.insight-card > p,
+.insight-disclaimer,
+.page-intro > p,
+.local-tag,
+.record-count,
+.record-form label,
+.income-form label,
+.goal-form label,
+.transaction-copy span,
+.income-note,
+.goal-amounts,
+.market-stat > span,
+.market-stat > small,
+.company-item-copy small,
+.company-symbol,
+.company-kpis span,
+.company-kpis small,
+.history-heading span,
+.history-source,
+.comparison-row > span,
+.educational-disclaimer,
+.risk-summary-banner p,
+.risk-total span,
+.risk-total small,
+.risk-asset-help,
+.risk-indicator p,
+.risk-disclaimer p,
+.chat-history-heading span,
+.chat-history-bottom small,
+.chat-header > div:nth-child(2) span,
+.message-author,
+.chat-date-divider,
+.composer-hint,
+.chat-footnote {
+  color: #a4b4b2;
+}
+
+.nav-item:hover,
+.icon-button:hover,
+.button-secondary:hover,
+.button-quiet:hover,
+.company-list-item:hover,
+.company-selected,
+.chat-history-item:hover {
+  background: #23353b;
+}
+
+.nav-item-active,
+.chat-history-active {
+  background: #244039;
+  color: #a2dfbd;
+}
+
+.nav-item-active::before,
+.chat-history-active > i {
+  background: #87c8a8;
+}
+
+.nav-new,
+.top-avatar,
+.avatar,
+.company-mini > b,
+.company-avatar,
+.period-pill,
+.indicator-tag {
+  background: #25363e;
+  color: #b3c9c3;
+}
+
+.profile-row,
+.transaction-row,
+.income-note,
+.goal-form,
+.chat-history-bottom,
+.chat-header,
+.company-kpis,
+.company-kpis > div,
+.risk-indicator {
+  border-color: #33474b;
+}
+
+.button-secondary,
+.record-form input,
+.record-form select,
+.income-form input,
+.goal-form input,
+.currency-input,
+.search-box,
+.suggested-questions button {
+  background: #1b2b33;
+  border-color: #3b5056;
+  color: #e7efeb;
+}
+
+.record-form input::placeholder,
+.goal-form input::placeholder,
+.search-box input::placeholder,
+.chat-composer input::placeholder {
+  color: #829694;
+}
+
+.record-form input:focus,
+.record-form select:focus,
+.income-form input:focus,
+.goal-form input:focus,
+.currency-input:focus-within,
+.chat-composer:focus-within {
+  border-color: #87c8a8;
+  box-shadow: 0 0 0 3px rgba(135, 200, 168, .15);
+}
+
+.currency-input input,
+.search-box input,
+.chat-composer input {
+  background: transparent;
+  color: #e7efeb;
+}
+
+.segmented-control,
+.button-quiet,
+.health-progress,
+.savings-track,
+.goal-track,
+.risk-track {
+  background: #25363e;
+}
+
+.segmented-control .segment-active {
+  background: #344b4d;
+  color: #b5e3c8;
+}
+
+.metric-card,
+.panel,
+.chat-shell,
+.insight-card {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.icon-blue,
+.icon-violet,
+.insight-spark,
+.company-list-item:hover .company-avatar,
+.company-selected .company-avatar,
+.transaction-investment,
+.indicator-blue {
+  background: #263843;
+  color: #a8c7ed;
+}
+
+.icon-rose,
+.transaction-expense {
+  background: #3a2b31;
+  color: #e7a1a3;
+}
+
+.icon-green,
+.check-circle,
+.health-badge,
+.indicator-green {
+  background: #243b34;
+  color: #9dd6b0;
+}
+
+.welcome-sun {
+  background: #283639;
+  border-color: #52645c;
+  color: #c6d4b4;
+}
+
+.welcome-leaf { background: #6b9e86; }
+.leaf-two { background: #a18c62; }
+.savings-ring::before,
+.donut-chart::before {
+  background: #16252e;
+}
+
+.savings-track i,
+.goal-track i,
+.health-progress i,
+.send-button {
+  background: #87c8a8;
+}
+
+.button-primary {
+  background: #87c8a8;
+  color: #102019;
+}
+
+.button-primary:hover,
+.send-button:hover {
+  background: #a2dfbd;
+}
+
+.message-bubble {
+  background: #253740;
+  border-color: #354b52;
+  color: #e2ebe7;
+}
+
+.message-user .message-bubble {
+  background: #355c4b;
+  border-color: #49765f;
+  color: #f0f7f2;
+}
+
+.chat-assistant-avatar,
+.message-avatar {
+  background: #283b40;
+  color: #a2d6bc;
+}
+
+.suggested-questions button:hover,
+.chat-history-item:hover {
+  border-color: #526a68;
+  color: #d4e7dc;
+}
+
+.chat-composer {
+  background: #1b2b33;
+  border-color: #3b5056;
+}
+
+.demo-notice,
+.risk-disclaimer {
+  background: #302c24;
+  border-color: #5a503a;
+}
+
+.demo-notice strong,
+.risk-disclaimer strong { color: #e0c58c; }
+.demo-notice p,
+.risk-disclaimer p { color: #c3b796; }
+.demo-notice-icon { background: #443d2e; color: #e0c58c; }
+.demo-chip,
+.account-demo-tag {
+  background: #3b3528;
+  color: #e0c58c;
+}
+
+.market-table-head,
+.market-row,
+.company-list-item {
+  border-color: #33474b;
+}
+
+.search-box:focus-within {
+  border-color: #87c8a8;
+}
+
+.company-list-item:hover,
+.company-selected {
+  background: #203239;
+}
+
+.compare-checkbox {
+  border-color: #52676a;
+  color: #a2d6bc;
+}
+
+.risk-summary-icon,
+.diversification-note,
+.indicator-amber {
+  background: #30342f;
+  color: #d6c58e;
+}
+
+.risk-summary-banner > div > span,
+.risk-summary-banner p { color: #acbbb3; }
+
+.change-up,
+.amount-investment,
+.health-checks b,
+.metric-detail em {
+  color: #91d2a6;
+}
+
+.change-down,
+.amount-expense {
+  color: #e39b9d;
+}
+
+.axis-label { fill: #93a6a5; }
+.cashflow-chart line,
+.history-chart line { stroke: #33474b; }
+.legend-expense { background: #92a2a1; }
+.chart-legend { color: #a4b4b2; }
+.health-badge i { background: #91d2a6; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
 }
